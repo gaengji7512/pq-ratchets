@@ -1,0 +1,7 @@
+{
+  "format": "evm-equivalence-v1",
+  "target": "shake256-keccak-perm-evm",
+  "note": "Draft starting from reference. Local optimization needed to reduce exec_gas by at least 720 from baseline 71420.",
+  "bytecode": "0x",
+  "source": "// SPDX-License-Identifier: MIT\npragma solidity 0.8.37;\n\n// Paste optimized version of baselines/shake256-keccak-perm-evm/Reference.sol here\ncontract KeccakPermDraft {\n    // TODO: optimize to reduce gas\n}\n"
+}
